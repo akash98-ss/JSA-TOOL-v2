@@ -1,0 +1,17 @@
+{
+  "name": "jsa-local-review",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-only JavaScript security hygiene review",
+  "scripts": {
+    "scan": "node cli.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "acorn": "8.15.0"
+  }
+}
